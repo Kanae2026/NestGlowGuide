@@ -670,7 +670,7 @@ window.translations.ja = {
 
     // バスルーム
 
-    al_bath_h1: "シャンプー類", al_bath_h2: "タオル（2泊以上の場合、2セット/人）", al_bath_h3: "バスマット",
+    al_bath_h1: "シャンプー類", al_bath_h2: "タオル（　2泊以上の場合、2セット/人）", al_bath_h3: "バスマット",
 
     al_bath_h4: "使い捨て歯ブラシ（1本/人）", al_bath_h5: "スリッパ（1足/人）", al_bath_h6: "ドライヤー",
 
