@@ -652,7 +652,7 @@ p_intro: "In the event of damage caused by intentional acts, negligence, or viol
 
  
 
-    al_bath_h1: "Shampoo, etc.", al_bath_h2: "Towels", al_bath_h3: "Bath Mat",
+    al_bath_h1: "Shampoo, etc.", al_bath_h2: "Towels (2 sets per person for stays of 2 nights or more)", al_bath_h3: "Bath Mat",
 
     al_bath_h4: "Disposable Toothbrush (1/person)", al_bath_h5: "Slippers (1 pair/person)", al_bath_h6: "Hair Dryer",
 
